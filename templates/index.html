@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disease Prediction</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        form { max-width: 400px; }
+        label { display: block; margin: 10px 0; }
+        input[type="checkbox"] { margin-right: 10px; }
+        button { padding: 10px 20px; background-color: #007bff; color: white; border: none; cursor: pointer; }
+        button:hover { background-color: #0056b3; }
+    </style>
+</head>
+<body>
+    <h1>Disease Prediction</h1>
+    <p>Select the symptoms you are experiencing:</p>
+    <form action="/predict" method="post">
+        <label><input type="checkbox" name="fever" value="1"> Fever</label>
+        <label><input type="checkbox" name="headache" value="1"> Headache</label>
+        <label><input type="checkbox" name="nausea" value="1"> Nausea</label>
+        <label><input type="checkbox" name="vomiting" value="1"> Vomiting</label>
+        <label><input type="checkbox" name="fatigue" value="1"> Fatigue</label>
+        <label><input type="checkbox" name="joint_pain" value="1"> Joint Pain</label>
+        <label><input type="checkbox" name="skin_rash" value="1"> Skin Rash</label>
+        <label><input type="checkbox" name="cough" value="1"> Cough</label>
+        <label><input type="checkbox" name="weight_loss" value="1"> Weight Loss</label>
+        <label><input type="checkbox" name="yellow_eyes" value="1"> Yellow Eyes</label>
+        <button type="submit">Predict Disease</button>
+    </form>
+</body>
+</html>
